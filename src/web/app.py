@@ -28,23 +28,35 @@ st.set_page_config(
 # -------------------------------------------------------------
 @st.cache_resource(show_spinner="Loading and warming up models...")
 def get_cached_pipeline():
-    """Initializes and pre-warms the complete multilingual routing pipeline."""
-    # Initialize best trained models
-    muril_model = TransformerWrapper(backbone_type="muril", epochs=1, seed=42)
-    # Fit dummy on train to restore fast structure
-    train_df = pd.read_csv(Path(__file__).parent.parent.parent / "data/processed/complaints_train.csv")
-    val_df = pd.read_csv(Path(__file__).parent.parent.parent / "data/processed/complaints_val.csv")
-    muril_model.fit(train_df.head(100), val_df.head(30))
-    
-    mt_model = MultiTaskModelWrapper(epochs=1, seed=42)
-    mt_model.fit(train_df.head(100), val_df.head(30))
-    
+    """Initializes and pre-warms the complete multilingual routing pipeline from saved artifacts."""
+    import joblib
+    from src.config import MODELS_DIR
+    from src.models.baselines import RuleBasedPriorityModel, TfidfLinearSVCModel
+
+    model_path = MODELS_DIR / "best_model.joblib"
+    if model_path.exists():
+        model = joblib.load(model_path)
+    else:
+        train_df = pd.read_csv(Path(__file__).parent.parent.parent / "data/processed/complaints_train.csv")
+        model = TfidfLinearSVCModel(random_state=42).fit(train_df["text"].tolist(), train_df["department"].tolist())
+
+    prio_model = RuleBasedPriorityModel()
+
     scaler = TemperatureScaler()
-    scaler.temperature = 1.15
+    cfg_path = MODELS_DIR / "pipeline_config.json"
+    if cfg_path.exists():
+        try:
+            with open(cfg_path, "r", encoding="utf-8") as f:
+                cfg = json.load(f)
+                scaler.temperature = float(cfg.get("temperature", 1.15))
+        except Exception:
+            scaler.temperature = 1.15
+    else:
+        scaler.temperature = 1.15
 
     pipeline = MultilingualRoutingPipeline(
-        model_wrapper=muril_model,
-        priority_model=mt_model,
+        model_wrapper=model,
+        priority_model=prio_model,
         temperature_scaler=scaler
     )
     pipeline.warmup()
