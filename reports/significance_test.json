@@ -1,0 +1,10 @@
+{
+  "observed_f1_delta": 0.1589,
+  "f1_best_model": 0.9915,
+  "f1_second_best": 0.8327,
+  "p_value": 0.0,
+  "ci_95_lower": 0.1117,
+  "ci_95_upper": 0.2115,
+  "is_statistically_significant": true,
+  "n_resamples": 1000
+}

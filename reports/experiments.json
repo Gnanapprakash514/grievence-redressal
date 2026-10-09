@@ -1,0 +1,270 @@
+{
+  "model_comparison": {
+    "TF-IDF + LinearSVC": {
+      "macro_f1_mean": 0.9915,
+      "macro_f1_std": 0.0,
+      "seeds": [
+        {
+          "seed": 42,
+          "macro_f1": 0.9915,
+          "accuracy": 0.9915,
+          "weighted_f1": 0.9915
+        },
+        {
+          "seed": 123,
+          "macro_f1": 0.9915,
+          "accuracy": 0.9915,
+          "weighted_f1": 0.9915
+        },
+        {
+          "seed": 999,
+          "macro_f1": 0.9915,
+          "accuracy": 0.9915,
+          "weighted_f1": 0.9915
+        }
+      ]
+    },
+    "mBERT fine-tuned": {
+      "macro_f1_mean": 0.7948,
+      "macro_f1_std": 0.0327,
+      "seeds": [
+        {
+          "seed": 42,
+          "macro_f1": 0.8327,
+          "accuracy": 0.8305,
+          "weighted_f1": 0.8315
+        },
+        {
+          "seed": 123,
+          "macro_f1": 0.7988,
+          "accuracy": 0.7966,
+          "weighted_f1": 0.7982
+        },
+        {
+          "seed": 999,
+          "macro_f1": 0.7528,
+          "accuracy": 0.7585,
+          "weighted_f1": 0.7537
+        }
+      ]
+    },
+    "IndicBERT fine-tuned": {
+      "macro_f1_mean": 0.8036,
+      "macro_f1_std": 0.0353,
+      "seeds": [
+        {
+          "seed": 42,
+          "macro_f1": 0.8031,
+          "accuracy": 0.8008,
+          "weighted_f1": 0.8032
+        },
+        {
+          "seed": 123,
+          "macro_f1": 0.7606,
+          "accuracy": 0.7585,
+          "weighted_f1": 0.7601
+        },
+        {
+          "seed": 999,
+          "macro_f1": 0.847,
+          "accuracy": 0.8475,
+          "weighted_f1": 0.8477
+        }
+      ]
+    },
+    "MuRIL fine-tuned": {
+      "macro_f1_mean": 0.7336,
+      "macro_f1_std": 0.0325,
+      "seeds": [
+        {
+          "seed": 42,
+          "macro_f1": 0.7789,
+          "accuracy": 0.7754,
+          "weighted_f1": 0.777
+        },
+        {
+          "seed": 123,
+          "macro_f1": 0.7175,
+          "accuracy": 0.7161,
+          "weighted_f1": 0.7176
+        },
+        {
+          "seed": 999,
+          "macro_f1": 0.7043,
+          "accuracy": 0.7034,
+          "weighted_f1": 0.7037
+        }
+      ]
+    }
+  },
+  "input_mode_variations": {
+    "MuRIL (Original Multilingual Text)": {
+      "macro_f1": 0.7789,
+      "accuracy": 0.7754,
+      "weighted_f1": 0.777
+    },
+    "MuRIL (Translated English Text)": {
+      "macro_f1": 0.9958,
+      "accuracy": 0.9958,
+      "weighted_f1": 0.9958
+    },
+    "MuRIL (Concatenated Original + Translated)": {
+      "macro_f1": 0.9832,
+      "accuracy": 0.9831,
+      "weighted_f1": 0.983
+    }
+  },
+  "priority_models": {
+    "Rule-based only": {
+      "macro_f1": 0.3691,
+      "quadratic_weighted_kappa": 0.3238,
+      "ordinal_mae": 0.8093,
+      "confusion_matrix": [
+        [
+          13,
+          26,
+          1,
+          3
+        ],
+        [
+          0,
+          63,
+          1,
+          2
+        ],
+        [
+          0,
+          49,
+          3,
+          1
+        ],
+        [
+          0,
+          46,
+          7,
+          21
+        ]
+      ],
+      "labels": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ]
+    },
+    "Transformer (MuRIL)": {
+      "macro_f1": 0.8393,
+      "quadratic_weighted_kappa": 0.7981,
+      "ordinal_mae": 0.2542,
+      "confusion_matrix": [
+        [
+          38,
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          53,
+          6,
+          3
+        ],
+        [
+          4,
+          3,
+          44,
+          2
+        ],
+        [
+          4,
+          3,
+          3,
+          64
+        ]
+      ],
+      "labels": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ]
+    },
+    "Multi-task Model (Joint)": {
+      "macro_f1": 0.4735,
+      "quadratic_weighted_kappa": 0.2107,
+      "ordinal_mae": 0.8008,
+      "confusion_matrix": [
+        [
+          5,
+          9,
+          24,
+          5
+        ],
+        [
+          1,
+          44,
+          15,
+          6
+        ],
+        [
+          3,
+          7,
+          40,
+          3
+        ],
+        [
+          4,
+          26,
+          9,
+          35
+        ]
+      ],
+      "labels": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ]
+    }
+  },
+  "ablations": {
+    "Full Model (MuRIL + Weights + Urgency)": {
+      "macro_f1": 0.8394,
+      "accuracy": 0.839,
+      "weighted_f1": 0.8396,
+      "use_class_weights": true,
+      "use_urgency_features": true
+    },
+    "Ablation: Without Class Weights": {
+      "macro_f1": 0.7815,
+      "accuracy": 0.7797,
+      "weighted_f1": 0.7831,
+      "use_class_weights": false,
+      "use_urgency_features": true
+    },
+    "Ablation: Without Urgency Features": {
+      "macro_f1": 0.7789,
+      "accuracy": 0.7754,
+      "weighted_f1": 0.777,
+      "use_class_weights": true,
+      "use_urgency_features": false
+    },
+    "Ablation: Base without Weights & Urgency": {
+      "macro_f1": 0.8044,
+      "accuracy": 0.8051,
+      "weighted_f1": 0.8041,
+      "use_class_weights": false,
+      "use_urgency_features": false
+    }
+  },
+  "significance_test": {
+    "observed_f1_delta": 0.1589,
+    "f1_best_model": 0.9915,
+    "f1_second_best": 0.8327,
+    "p_value": 0.0,
+    "ci_95_lower": 0.1117,
+    "ci_95_upper": 0.2115,
+    "is_statistically_significant": true,
+    "n_resamples": 1000
+  }
+}

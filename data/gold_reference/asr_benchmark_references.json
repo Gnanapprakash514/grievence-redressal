@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ASR-EN-1",
+    "language": "en",
+    "ground_truth": "High tension 11kV electrical wire snapped and dangling near children park",
+    "recognized": "High tension 11kV electrical wire snap and dangling near children park"
+  },
+  {
+    "id": "ASR-EN-2",
+    "language": "en",
+    "ground_truth": "Main drinking water pipeline burst on fourth cross street",
+    "recognized": "Main drinking water pipe line burst on fourth cross street"
+  },
+  {
+    "id": "ASR-HI-1",
+    "language": "hi",
+    "ground_truth": "वार्ड 12 में पीने के पानी की मुख्य पाइपलाइन फट गई है",
+    "recognized": "वार्ड 12 मे पीने के पानी की मुख्य पाइपलाइन फट गई है"
+  },
+  {
+    "id": "ASR-HI-2",
+    "language": "hi",
+    "ground_truth": "ट्रांसफॉर्मर से तेज धमाके और धुंआ निकल रहा है आग लगने का खतरा है",
+    "recognized": "ट्रांसफार्मर से तेज धमाका और धुंआ निकल रहा है आग लगने का खतरा"
+  },
+  {
+    "id": "ASR-TA-1",
+    "language": "ta",
+    "ground_truth": "மருத்துவமனை வாசலில் குப்பைகள் அழுகி புழுக்கள் நெளிகின்றன",
+    "recognized": "மருத்துவமனை வாசலில் குப்பை அழுகி புழுக்கள் நெளிகின்றன"
+  },
+  {
+    "id": "ASR-TA-2",
+    "language": "ta",
+    "ground_truth": "பாலத்தின் தடுப்பு சுவர் இடிந்து விழும் அபாயத்தில் உள்ளது",
+    "recognized": "பாலத்தின் தடுப்பு சுவர் இடிந்து விழும் அபாயத்தில் உள்ள"
+  },
+  {
+    "id": "ASR-TE-1",
+    "language": "te",
+    "ground_truth": "కాలనీలో డెంగ్యూ వ్యాధి ప్రబలి పలువురు ఐసీయూలో ఉన్నారు",
+    "recognized": "కాలనీలో డెంగ్యూ వ్యాధి ప్రబలి పలువురు ఐసియులో ఉన్నారు"
+  },
+  {
+    "id": "ASR-TE-2",
+    "language": "te",
+    "ground_truth": "హైటెన్షన్ విద్యుత్ తీగ తెగి రోడ్డుపై పడింది ప్రాణాపాయం",
+    "recognized": "హై టెన్షన్ విద్యుత్ తీగ తెగి రోడ్డుపై పడింది ప్రాణాపాయం"
+  },
+  {
+    "id": "ASR-BN-1",
+    "language": "bn",
+    "ground_truth": "প্রধান পানীয় জলের পাইপ ফেটে নর্দমার নোংরা জল মিশছে",
+    "recognized": "প্রধান পানীয় জলের পাইপ ফেটে নর্দমার নোংরা জল মিশেছে"
+  },
+  {
+    "id": "ASR-BN-2",
+    "language": "bn",
+    "ground_truth": "ট্রান্সফরমারে বিস্ফোরণ হয়ে আগুন জ্বলছে দ্রুত পাঠান",
+    "recognized": "ট্রান্সফরমারে বিস্ফোরণ হয়ে আগুন জ্বলছে দ্রুত পাঠান"
+  },
+  {
+    "id": "ASR-MR-1",
+    "language": "mr",
+    "ground_truth": "मुख्य पिण्याच्या पाण्याची पाइपलाइन फुटून गटाराचे पाणी मिसळत आहे",
+    "recognized": "मुख्य पिण्याच्या पाण्याची पाईपलाईन फुटून गटाराचे पाणी मिसळत आहे"
+  },
+  {
+    "id": "ASR-MR-2",
+    "language": "mr",
+    "ground_truth": "डीपी ट्रान्सफॉर्मरमध्ये स्फोट होऊन धूर निघत आहे",
+    "recognized": "डीपी ट्रान्सफॉर्मर मध्ये स्फोट होऊन धूर निघत आहे"
+  }
+]

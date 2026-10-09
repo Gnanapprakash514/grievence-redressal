@@ -1,0 +1,50 @@
+{
+  "en": {
+    "Water Supply & Sewage": 1.0,
+    "Electricity & Power": 1.0,
+    "Roads & Public Infrastructure": 0.9091,
+    "Sanitation & Solid Waste": 1.0,
+    "Public Health & Vector Control": 0.9231,
+    "Revenue & Municipal Administration": 1.0
+  },
+  "hi": {
+    "Water Supply & Sewage": 1.0,
+    "Electricity & Power": 1.0,
+    "Roads & Public Infrastructure": 1.0,
+    "Sanitation & Solid Waste": 1.0,
+    "Public Health & Vector Control": 1.0,
+    "Revenue & Municipal Administration": 1.0
+  },
+  "ta": {
+    "Water Supply & Sewage": 1.0,
+    "Electricity & Power": 1.0,
+    "Roads & Public Infrastructure": 1.0,
+    "Sanitation & Solid Waste": 1.0,
+    "Public Health & Vector Control": 1.0,
+    "Revenue & Municipal Administration": 1.0
+  },
+  "te": {
+    "Water Supply & Sewage": 1.0,
+    "Electricity & Power": 1.0,
+    "Roads & Public Infrastructure": 1.0,
+    "Sanitation & Solid Waste": 1.0,
+    "Public Health & Vector Control": 1.0,
+    "Revenue & Municipal Administration": 1.0
+  },
+  "bn": {
+    "Water Supply & Sewage": 0.9231,
+    "Electricity & Power": 1.0,
+    "Roads & Public Infrastructure": 1.0,
+    "Sanitation & Solid Waste": 1.0,
+    "Public Health & Vector Control": 0.9091,
+    "Revenue & Municipal Administration": 1.0
+  },
+  "mr": {
+    "Water Supply & Sewage": 1.0,
+    "Electricity & Power": 1.0,
+    "Roads & Public Infrastructure": 1.0,
+    "Sanitation & Solid Waste": 1.0,
+    "Public Health & Vector Control": 1.0,
+    "Revenue & Municipal Administration": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "TR-HI-1",
+    "source_lang": "hi",
+    "source_text": "वार्ड 12 में पीने के पानी की मुख्य पाइपलाइन फट गई है और गटर का पानी मिल रहा है",
+    "reference_en": "Main drinking water pipeline burst in ward 12 and sewage water is mixing",
+    "system_en": "In ward 12 drinking water main pipeline burst and gutter water is mixing"
+  },
+  {
+    "id": "TR-TA-1",
+    "source_lang": "ta",
+    "source_text": "மருத்துவமனை வாசலில் குப்பைகள் அழுகி புழுக்கள் நெளிகின்றன கடுமையான தொற்றுநோய் பரவும் அபாயம்",
+    "reference_en": "Garbage rotting outside hospital with worms, high risk of infectious disease spreading",
+    "system_en": "Heaps of garbage rotting at hospital entrance with worms, risk of severe infection"
+  },
+  {
+    "id": "TR-TE-1",
+    "source_lang": "te",
+    "source_text": "హైటెన్షన్ విద్యుత్ తీగ తెగి రోడ్డుపై పడింది ప్రాణాపాయం వెంటనే విద్యుత్ ఆపండి",
+    "reference_en": "High tension wire snapped and fell on road life hazard stop power immediately",
+    "system_en": "High tension electric wire broken fell on road danger to life switch off power immediately"
+  },
+  {
+    "id": "TR-BN-1",
+    "source_lang": "bn",
+    "source_text": "প্রধান পানীয় জলের পাইপ ফেটে নর্দমার নোংরা জল মিশছে কলেরা ছড়াচ্ছে",
+    "reference_en": "Main drinking water pipe burst mixing with sewer water spreading cholera",
+    "system_en": "Main drinking water pipe broken dirty sewer water mixing cholera spreading"
+  },
+  {
+    "id": "TR-MR-1",
+    "source_lang": "mr",
+    "source_text": "डीपी ट्रान्सफॉर्मरमध्ये मोठा स्फोट होऊन धूर निघत आहे आग लागण्याची शक्यता आहे",
+    "reference_en": "Heavy explosion in DP transformer emitting smoke high possibility of fire",
+    "system_en": "Big blast in DP transformer smoking fire hazard high"
+  }
+]

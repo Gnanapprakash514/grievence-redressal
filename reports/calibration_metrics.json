@@ -1,0 +1,170 @@
+{
+  "learned_temperature": 3.5,
+  "ece_uncalibrated": 0.9038,
+  "ece_calibrated": 0.4111,
+  "improvement_pct": 54.51,
+  "uncalibrated_bins": [
+    {
+      "bin_lower": 0.0,
+      "bin_upper": 0.1,
+      "bin_center": 0.05,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.05
+    },
+    {
+      "bin_lower": 0.1,
+      "bin_upper": 0.2,
+      "bin_center": 0.15,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.15
+    },
+    {
+      "bin_lower": 0.2,
+      "bin_upper": 0.3,
+      "bin_center": 0.25,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.25
+    },
+    {
+      "bin_lower": 0.3,
+      "bin_upper": 0.4,
+      "bin_center": 0.35,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.35
+    },
+    {
+      "bin_lower": 0.4,
+      "bin_upper": 0.5,
+      "bin_center": 0.45,
+      "count": 1,
+      "accuracy": 0.0,
+      "confidence": 0.4616
+    },
+    {
+      "bin_lower": 0.5,
+      "bin_upper": 0.6,
+      "bin_center": 0.55,
+      "count": 3,
+      "accuracy": 0.0,
+      "confidence": 0.5783
+    },
+    {
+      "bin_lower": 0.6,
+      "bin_upper": 0.7,
+      "bin_center": 0.65,
+      "count": 18,
+      "accuracy": 0.0,
+      "confidence": 0.6597
+    },
+    {
+      "bin_lower": 0.7,
+      "bin_upper": 0.8,
+      "bin_center": 0.75,
+      "count": 18,
+      "accuracy": 0.0,
+      "confidence": 0.7413
+    },
+    {
+      "bin_lower": 0.8,
+      "bin_upper": 0.9,
+      "bin_center": 0.85,
+      "count": 9,
+      "accuracy": 0.0,
+      "confidence": 0.8625
+    },
+    {
+      "bin_lower": 0.9,
+      "bin_upper": 1.0,
+      "bin_center": 0.95,
+      "count": 187,
+      "accuracy": 0.0,
+      "confidence": 0.9524
+    }
+  ],
+  "calibrated_bins": [
+    {
+      "bin_lower": 0.0,
+      "bin_upper": 0.1,
+      "bin_center": 0.05,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.05
+    },
+    {
+      "bin_lower": 0.1,
+      "bin_upper": 0.2,
+      "bin_center": 0.15,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.15
+    },
+    {
+      "bin_lower": 0.2,
+      "bin_upper": 0.3,
+      "bin_center": 0.25,
+      "count": 22,
+      "accuracy": 0.0,
+      "confidence": 0.2883
+    },
+    {
+      "bin_lower": 0.3,
+      "bin_upper": 0.4,
+      "bin_center": 0.35,
+      "count": 31,
+      "accuracy": 0.0,
+      "confidence": 0.345
+    },
+    {
+      "bin_lower": 0.4,
+      "bin_upper": 0.5,
+      "bin_center": 0.45,
+      "count": 183,
+      "accuracy": 0.0,
+      "confidence": 0.4371
+    },
+    {
+      "bin_lower": 0.5,
+      "bin_upper": 0.6,
+      "bin_center": 0.55,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.55
+    },
+    {
+      "bin_lower": 0.6,
+      "bin_upper": 0.7,
+      "bin_center": 0.65,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.65
+    },
+    {
+      "bin_lower": 0.7,
+      "bin_upper": 0.8,
+      "bin_center": 0.75,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.75
+    },
+    {
+      "bin_lower": 0.8,
+      "bin_upper": 0.9,
+      "bin_center": 0.85,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.85
+    },
+    {
+      "bin_lower": 0.9,
+      "bin_upper": 1.0,
+      "bin_center": 0.95,
+      "count": 0,
+      "accuracy": 0.0,
+      "confidence": 0.95
+    }
+  ]
+}

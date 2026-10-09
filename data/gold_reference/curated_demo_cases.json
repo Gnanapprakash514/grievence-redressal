@@ -1,0 +1,134 @@
+[
+  {
+    "id": "DEMO-HI-01",
+    "language": "hi",
+    "type": "Code-Mixed & Urgent",
+    "text": "Main road pe 11kV electrical wire toot gaya hai aur sparks nikal rahe hain, school ke paas hai extreme danger!",
+    "translated_text": "High voltage 11kV electric wire snapped on main road and sparks flying, extreme danger near school!",
+    "department": "Electricity & Power",
+    "priority": "Critical",
+    "audio_file": "hi_urgent_wire.wav",
+    "note": "Tricky code-mixed Hindi-English with high urgency trigger words."
+  },
+  {
+    "id": "DEMO-HI-02",
+    "language": "hi",
+    "type": "Standard",
+    "text": "पिछले 3 दिनों से हमारे मोहल्ले में जल आपूर्ति पूरी तरह ठप है, नलों में एक बूंद पानी नहीं आ रहा।",
+    "translated_text": "For the last 3 days water supply in our locality is completely shut, not a single drop of water in taps.",
+    "department": "Water Supply & Sewage",
+    "priority": "High",
+    "audio_file": "hi_water_supply.wav",
+    "note": "Clear Hindi grievance regarding prolonged drinking water outage."
+  },
+  {
+    "id": "DEMO-TA-01",
+    "language": "ta",
+    "type": "Voice Sample (Benchmark)",
+    "text": "மருத்துவமனை வாசலில் குப்பைகள் அழுகி புழுக்கள் நெளிகின்றன, கடுமையான தொற்றுநோய் பரவும் அபாயம் ஏற்பட்டுள்ளது.",
+    "translated_text": "Heaps of uncollected garbage rotting outside hospital with maggots, severe risk of epidemic spreading.",
+    "department": "Sanitation & Solid Waste",
+    "priority": "Critical",
+    "audio_file": "ta_hospital_waste.wav",
+    "note": "Recorded voice sample testing Tamil ASR and routing accuracy."
+  },
+  {
+    "id": "DEMO-TA-02",
+    "language": "ta",
+    "type": "Standard",
+    "text": "பாலத்தின் தடுப்பு சுவர் இடிந்து விழும் அபாயத்தில் உள்ளது, கனமழை பெய்தால் ஆற்றில் விழ வாய்ப்புள்ளது.",
+    "translated_text": "The bridge retaining wall is at risk of collapse; heavy rains may cause it to fall into river.",
+    "department": "Roads & Public Infrastructure",
+    "priority": "High",
+    "audio_file": "ta_bridge_wall.wav",
+    "note": "Tamil civic infrastructure safety hazard."
+  },
+  {
+    "id": "DEMO-TE-01",
+    "language": "te",
+    "type": "Critical Hazard",
+    "text": "కాలనీలో డెంగ్యూ వ్యాధి ప్రబలి 15 మంది ఐసీయూలో ఉన్నారు, వెంటనే అత్యవసర ఫాగింగ్ చేయించండి!",
+    "translated_text": "Dengue epidemic outbreak in colony with 15 people in ICU, perform emergency fogging immediately!",
+    "department": "Public Health & Vector Control",
+    "priority": "Critical",
+    "audio_file": "te_dengue_outbreak.wav",
+    "note": "Critical public health emergency requiring immediate routing priority."
+  },
+  {
+    "id": "DEMO-TE-02",
+    "language": "te",
+    "type": "Standard",
+    "text": "ఆస్తి పన్ను సకాలంలో చెల్లించిన రసీదు ఉన్నప్పటికీ పెనాల్టీతో తప్పుడు డిమాండ్ నోటీసు వచ్చింది.",
+    "translated_text": "Despite having receipt of paying property tax on time, received incorrect demand notice with penalty.",
+    "department": "Revenue & Municipal Administration",
+    "priority": "Medium",
+    "audio_file": "te_property_tax.wav",
+    "note": "Telugu administrative taxation complaint."
+  },
+  {
+    "id": "DEMO-BN-01",
+    "language": "bn",
+    "type": "Low Confidence (Needs Human Review)",
+    "text": "রাস্তার ধারের অবস্থা খুব খারাপ, সবাই ভোগান্তিতে আছে, অবিলম্বে পরিদর্শন করুন।",
+    "translated_text": "Condition near roadside is very bad, everyone is suffering, inspect immediately.",
+    "department": "Roads & Public Infrastructure",
+    "priority": "Medium",
+    "audio_file": "bn_ambiguous_road.wav",
+    "note": "Ambiguous complaint with sparse lexical cues, triggers low confidence (<0.72) and routes to Human Review."
+  },
+  {
+    "id": "DEMO-BN-02",
+    "language": "bn",
+    "type": "Standard",
+    "text": "প্রধান পানীয় জলের পাইপ ফেটে নর্দমার নোংরা জল মিশছে, পাড়ায় কলেরার আশঙ্কা দেখা দিয়েছে।",
+    "translated_text": "Main drinking water pipe burst mixing with sewer water, cholera outbreak fear in locality.",
+    "department": "Water Supply & Sewage",
+    "priority": "Critical",
+    "audio_file": "bn_water_pipe.wav",
+    "note": "Severe Bengali civic water emergency."
+  },
+  {
+    "id": "DEMO-MR-01",
+    "language": "mr",
+    "type": "Standard",
+    "text": "डीपी ट्रान्सफॉर्मरमध्ये मोठा स्फोट होऊन धूर निघत आहे, आग भडकण्याची दाट शक्यता आहे.",
+    "translated_text": "Big explosion in DP transformer with heavy smoke, high risk of fire spreading.",
+    "department": "Electricity & Power",
+    "priority": "Critical",
+    "audio_file": "mr_transformer_blast.wav",
+    "note": "Marathi electrical explosion emergency."
+  },
+  {
+    "id": "DEMO-MR-02",
+    "language": "mr",
+    "type": "Standard",
+    "text": "पिसाळलेल्या मोकाट कुत्र्यांनी दोन लहान मुलांवर हल्ला केला असून तातडीने त्यांचा बंदोबस्त करावा.",
+    "translated_text": "Rabid stray dogs attacked two small children, urgent action needed to capture them.",
+    "department": "Public Health & Vector Control",
+    "priority": "High",
+    "audio_file": "mr_stray_dogs.wav",
+    "note": "Marathi animal control and public health issue."
+  },
+  {
+    "id": "DEMO-EN-01",
+    "language": "en",
+    "type": "Critical Hazard",
+    "text": "High tension 11kV electrical wire snapped and dangling near children play park, extreme life danger!",
+    "translated_text": "High tension 11kV electrical wire snapped and dangling near children play park, extreme life danger!",
+    "department": "Electricity & Power",
+    "priority": "Critical",
+    "audio_file": "en_live_wire.wav",
+    "note": "Immediate life hazard triggering top priority and instant dispatch."
+  },
+  {
+    "id": "DEMO-EN-02",
+    "language": "en",
+    "type": "Administrative / Low Priority",
+    "text": "Requested mutation and name transfer for property registered under survey number 44/2 last month.",
+    "translated_text": "Requested mutation and name transfer for property registered under survey number 44/2 last month.",
+    "department": "Revenue & Municipal Administration",
+    "priority": "Low",
+    "audio_file": "en_mutation.wav",
+    "note": "Routine administrative request with zero urgency indicators."
+  }
+]

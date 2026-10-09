@@ -1,0 +1,113 @@
+{
+  "Rule-based only": {
+    "macro_f1": 0.3691,
+    "quadratic_weighted_kappa": 0.3238,
+    "ordinal_mae": 0.8093,
+    "confusion_matrix": [
+      [
+        13,
+        26,
+        1,
+        3
+      ],
+      [
+        0,
+        63,
+        1,
+        2
+      ],
+      [
+        0,
+        49,
+        3,
+        1
+      ],
+      [
+        0,
+        46,
+        7,
+        21
+      ]
+    ],
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ]
+  },
+  "Transformer (MuRIL)": {
+    "macro_f1": 0.8393,
+    "quadratic_weighted_kappa": 0.7981,
+    "ordinal_mae": 0.2542,
+    "confusion_matrix": [
+      [
+        38,
+        2,
+        1,
+        2
+      ],
+      [
+        4,
+        53,
+        6,
+        3
+      ],
+      [
+        4,
+        3,
+        44,
+        2
+      ],
+      [
+        4,
+        3,
+        3,
+        64
+      ]
+    ],
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ]
+  },
+  "Multi-task Model (Joint)": {
+    "macro_f1": 0.4735,
+    "quadratic_weighted_kappa": 0.2107,
+    "ordinal_mae": 0.8008,
+    "confusion_matrix": [
+      [
+        5,
+        9,
+        24,
+        5
+      ],
+      [
+        1,
+        44,
+        15,
+        6
+      ],
+      [
+        3,
+        7,
+        40,
+        3
+      ],
+      [
+        4,
+        26,
+        9,
+        35
+      ]
+    ],
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ]
+  }
+}

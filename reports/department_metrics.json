@@ -1,0 +1,101 @@
+{
+  "accuracy": 0.9915,
+  "macro_f1": 0.9915,
+  "weighted_f1": 0.9915,
+  "per_class": {
+    "Water Supply & Sewage": {
+      "precision": 0.9756,
+      "recall": 1.0,
+      "f1": 0.9877,
+      "support": 40
+    },
+    "Electricity & Power": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 40
+    },
+    "Roads & Public Infrastructure": {
+      "precision": 1.0,
+      "recall": 0.9762,
+      "f1": 0.988,
+      "support": 42
+    },
+    "Sanitation & Solid Waste": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 38
+    },
+    "Public Health & Vector Control": {
+      "precision": 0.9737,
+      "recall": 0.9737,
+      "f1": 0.9737,
+      "support": 38
+    },
+    "Revenue & Municipal Administration": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 38
+    }
+  },
+  "confusion_matrix": [
+    [
+      40,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      40,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      41,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      38,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      37,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      38
+    ]
+  ],
+  "labels": [
+    "Water Supply & Sewage",
+    "Electricity & Power",
+    "Roads & Public Infrastructure",
+    "Sanitation & Solid Waste",
+    "Public Health & Vector Control",
+    "Revenue & Municipal Administration"
+  ]
+}

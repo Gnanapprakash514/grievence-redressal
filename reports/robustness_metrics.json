@@ -1,0 +1,22 @@
+{
+  "clean": {
+    "macro_f1": 0.9915,
+    "retention_pct": 100.0
+  },
+  "typos": {
+    "macro_f1": 0.9829,
+    "retention_pct": 99.13
+  },
+  "code_mixing": {
+    "macro_f1": 0.9915,
+    "retention_pct": 100.0
+  },
+  "asr_noise": {
+    "macro_f1": 0.9915,
+    "retention_pct": 100.0
+  },
+  "short_text": {
+    "macro_f1": 0.8426,
+    "retention_pct": 84.98
+  }
+}

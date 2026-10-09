@@ -1,0 +1,17 @@
+{
+  "end_to_end_accuracy": 0.9568,
+  "asr_wer_by_language": {
+    "en": 0.1566,
+    "hi": 0.1488,
+    "ta": 0.1548,
+    "te": 0.2143,
+    "bn": 0.127,
+    "mr": 0.1984,
+    "overall_mean_wer": 0.1666
+  },
+  "translation_metrics": {
+    "bleu": 14.95,
+    "chrf": 55.35,
+    "reference_sample_count": 5
+  }
+}

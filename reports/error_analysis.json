@@ -1,0 +1,182 @@
+[
+  {
+    "id": "CMP-1112",
+    "language": "en",
+    "text": "Citizens report: Requesting installation of speed breaker near kindergarten school entrance.",
+    "true_department": "Roads & Public Infrastructure",
+    "predicted_department": "Public Health & Vector Control",
+    "confidence": 0.6994,
+    "likely_root_cause": "Ambiguous lexical overlap across department jurisdictions"
+  },
+  {
+    "id": "CMP-2064",
+    "language": "bn",
+    "text": "\u09a8\u09be\u0997\u09b0\u09bf\u0995 \u0985\u09ad\u09bf\u09af\u09cb\u0997: \u09b0\u09be\u09b8\u09cd\u09a4\u09be\u09b0 \u09ae\u09be\u099d\u09c7 \u0996\u09cb\u09b2\u09be \u09ae\u09cd\u09af\u09be\u09a8\u09b9\u09cb\u09b2 \u09ae\u09c3\u09a4\u09cd\u09af\u09c1\u09ab\u09be\u0981\u09a6\u09c7 \u09aa\u09b0\u09bf\u09a3\u09a4 \u09b9\u09af\u09bc\u09c7\u099b\u09c7, \u09a6\u09cd\u09b0\u09c1\u09a4 \u09a2\u09be\u0995\u09a8\u09be \u09b2\u09be\u0997\u09be\u09a8\u0964",
+    "true_department": "Roads & Public Infrastructure",
+    "predicted_department": "Roads & Public Infrastructure",
+    "confidence": 0.685,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-2095",
+    "language": "bn",
+    "text": "\u09a8\u09be\u0997\u09b0\u09bf\u0995 \u0985\u09ad\u09bf\u09af\u09cb\u0997: \u09ac\u09be\u099c\u09be\u09b0 \u098f\u09b2\u09be\u0995\u09be\u09af\u09bc \u099c\u09c8\u09ac \u0993 \u0985\u099c\u09c8\u09ac \u09ac\u09b0\u09cd\u099c\u09cd\u09af\u09c7\u09b0 \u099c\u09a8\u09cd\u09af \u09aa\u09c3\u09a5\u0995 \u09ac\u09bf\u09a8 \u09b8\u09cd\u09a5\u09be\u09aa\u09a8\u09c7\u09b0 \u0986\u09ac\u09c7\u09a6\u09a8\u0964",
+    "true_department": "Sanitation & Solid Waste",
+    "predicted_department": "Sanitation & Solid Waste",
+    "confidence": 0.6789,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-2248",
+    "language": "mr",
+    "text": "\u0905\u0924\u093f \u092e\u0939\u0924\u094d\u0924\u094d\u0935\u093e\u091a\u0947: \u0918\u0930\u093e\u091a\u094d\u092f\u093e \u092e\u0941\u0916\u094d\u092f \u092a\u094d\u0930\u0935\u0947\u0936\u0926\u094d\u0935\u093e\u0930\u093e\u0938\u092e\u094b\u0930\u0940\u0932 \u0935\u093f\u091c\u0947\u091a\u093e \u0916\u093e\u0902\u092c \u0939\u0932\u0935\u093f\u0923\u094d\u092f\u093e\u092c\u093e\u092c\u0924 \u0935\u093f\u0928\u0902\u0924\u0940 \u0905\u0930\u094d\u091c.",
+    "true_department": "Electricity & Power",
+    "predicted_department": "Electricity & Power",
+    "confidence": 0.6765,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-1345",
+    "language": "hi",
+    "text": "\u0928\u093e\u0917\u0930\u093f\u0915 \u0938\u092e\u0938\u094d\u092f\u093e: \u091a\u094c\u0930\u093e\u0939\u0947 \u0915\u0940 \u091f\u094d\u0930\u0948\u092b\u093f\u0915 \u0932\u093e\u0907\u091f \u0916\u0930\u093e\u092c \u0939\u0948 \u091c\u093f\u0938\u0938\u0947 \u0932\u0902\u092c\u093e \u091c\u093e\u092e \u0932\u0917 \u0930\u0939\u093e \u0939\u0948\u0964",
+    "true_department": "Roads & Public Infrastructure",
+    "predicted_department": "Roads & Public Infrastructure",
+    "confidence": 0.6745,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-2082",
+    "language": "bn",
+    "text": "\u098f\u09b2\u09be\u0995\u09be\u09b0 \u09b8\u09ae\u09b8\u09cd\u09af\u09be: \u09a8\u09bf\u0995\u09be\u09b6\u09bf \u09a8\u09be\u09b2\u09be\u09b0 \u09a7\u09be\u09b0\u09c7 \u0985\u09ac\u09c8\u09a7\u09ad\u09be\u09ac\u09c7 \u09ac\u09be\u09a1\u09bc\u09bf \u09ad\u09be\u0999\u09be\u09b0 \u09b0\u09be\u09ac\u09bf\u09b6 \u09ab\u09c7\u09b2\u09be \u09b9\u099a\u09cd\u099b\u09c7\u0964",
+    "true_department": "Sanitation & Solid Waste",
+    "predicted_department": "Sanitation & Solid Waste",
+    "confidence": 0.6708,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-1550",
+    "language": "ta",
+    "text": "\u0baa\u0b95\u0bc1\u0ba4\u0bbf \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bcb\u0bb0\u0bbf\u0b95\u0bcd\u0b95\u0bc8: \u0bae\u0bbf\u0ba9\u0bcd\u0bae\u0bbe\u0bb1\u0bcd\u0bb1\u0bbf \u0bb5\u0bc6\u0b9f\u0bbf\u0ba4\u0bcd\u0ba4\u0bc1 \u0b95\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bc8 \u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bc7\u0bb1\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1, \u0b95\u0bc1\u0b9f\u0bbf\u0baf\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bc1 \u0baa\u0b95\u0bc1\u0ba4\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0ba4\u0bc0 \u0bb5\u0bbf\u0baa\u0ba4\u0bcd\u0ba4\u0bc1 \u0b85\u0baa\u0bbe\u0baf\u0bae\u0bcd.",
+    "true_department": "Electricity & Power",
+    "predicted_department": "Electricity & Power",
+    "confidence": 0.6626,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-2104",
+    "language": "bn",
+    "text": "\u099c\u09b0\u09c1\u09b0\u09bf \u09a8\u09cb\u099f\u09bf\u09b6: \u09ac\u09be\u099c\u09be\u09b0 \u098f\u09b2\u09be\u0995\u09be\u09af\u09bc \u099c\u09c8\u09ac \u0993 \u0985\u099c\u09c8\u09ac \u09ac\u09b0\u09cd\u099c\u09cd\u09af\u09c7\u09b0 \u099c\u09a8\u09cd\u09af \u09aa\u09c3\u09a5\u0995 \u09ac\u09bf\u09a8 \u09b8\u09cd\u09a5\u09be\u09aa\u09a8\u09c7\u09b0 \u0986\u09ac\u09c7\u09a6\u09a8\u0964",
+    "true_department": "Sanitation & Solid Waste",
+    "predicted_department": "Sanitation & Solid Waste",
+    "confidence": 0.6482,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-2044",
+    "language": "bn",
+    "text": "\u09a8\u09be\u0997\u09b0\u09bf\u0995 \u0985\u09ad\u09bf\u09af\u09cb\u0997: \u09ab\u09c1\u099f\u09aa\u09be\u09a5 \u09ac\u09c7\u09a6\u0996\u09b2 \u09b9\u09af\u09bc\u09c7 \u09af\u09be\u0993\u09af\u09bc\u09be\u09af\u09bc \u09aa\u09a5\u099a\u09be\u09b0\u09c0\u09a6\u09c7\u09b0 \u09ac\u09cd\u09af\u09b8\u09cd\u09a4 \u09b0\u09be\u09b8\u09cd\u09a4\u09be\u09af\u09bc \u099a\u09b2\u09a4\u09c7 \u09b9\u099a\u09cd\u099b\u09c7\u0964",
+    "true_department": "Roads & Public Infrastructure",
+    "predicted_department": "Roads & Public Infrastructure",
+    "confidence": 0.6474,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-1269",
+    "language": "hi",
+    "text": "\u0935\u093e\u0930\u094d\u0921 \u0938\u0942\u091a\u0928\u093e: \u0928\u090f \u091c\u0932 \u0915\u0928\u0947\u0915\u094d\u0936\u0928 \u0915\u0947 \u0932\u093f\u090f \u0906\u0935\u0947\u0926\u0928 \u0915\u093f\u092f\u093e \u0925\u093e, 20 \u0926\u093f\u0928 \u092c\u093e\u0926 \u092d\u0940 \u0915\u094b\u0908 \u0938\u0924\u094d\u092f\u093e\u092a\u0928 \u0928\u0939\u0940\u0902 \u0939\u0941\u0906\u0964",
+    "true_department": "Water Supply & Sewage",
+    "predicted_department": "Water Supply & Sewage",
+    "confidence": 0.6458,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-1337",
+    "language": "hi",
+    "text": "\u0935\u093e\u0930\u094d\u0921 \u0938\u0942\u091a\u0928\u093e: \u091a\u094c\u0930\u093e\u0939\u0947 \u0915\u0940 \u091f\u094d\u0930\u0948\u092b\u093f\u0915 \u0932\u093e\u0907\u091f \u0916\u0930\u093e\u092c \u0939\u0948 \u091c\u093f\u0938\u0938\u0947 \u0932\u0902\u092c\u093e \u091c\u093e\u092e \u0932\u0917 \u0930\u0939\u093e \u0939\u0948\u0964",
+    "true_department": "Roads & Public Infrastructure",
+    "predicted_department": "Roads & Public Infrastructure",
+    "confidence": 0.6446,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-1103",
+    "language": "en",
+    "text": "Citizens report: Pedestrian walkway encroached by illegal hoardings and debris, pedestrians forced onto road.",
+    "true_department": "Roads & Public Infrastructure",
+    "predicted_department": "Roads & Public Infrastructure",
+    "confidence": 0.642,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-1013",
+    "language": "en",
+    "text": "Citizens report: Drainage manhole overflowing near government primary school, foul smell and health hazard.",
+    "true_department": "Water Supply & Sewage",
+    "predicted_department": "Water Supply & Sewage",
+    "confidence": 0.6403,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-1459",
+    "language": "hi",
+    "text": "\u091f\u094d\u0930\u0947\u0921 \u0932\u093e\u0907\u0938\u0947\u0902\u0938 \u0928\u0935\u0940\u0928\u0940\u0915\u0930\u0923 \u0915\u0940 \u0935\u0947\u092c\u0938\u093e\u0907\u091f \u092a\u093f\u091b\u0932\u0947 \u0924\u0940\u0928 \u0926\u093f\u0928\u094b\u0902 \u0938\u0947 \u0938\u0930\u094d\u0935\u0930 \u090f\u0930\u0930 \u0926\u093f\u0916\u093e \u0930\u0939\u0940 \u0939\u0948\u0964",
+    "true_department": "Revenue & Municipal Administration",
+    "predicted_department": "Revenue & Municipal Administration",
+    "confidence": 0.6383,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-1540",
+    "language": "ta",
+    "text": "\u0baa\u0bc1\u0b95\u0bbe\u0bb0\u0bcd \u0bb5\u0bbf\u0bb5\u0bb0\u0bae\u0bcd: \u0bae\u0bbf\u0ba9\u0bcd\u0bae\u0bbe\u0bb1\u0bcd\u0bb1\u0bbf \u0bb5\u0bc6\u0b9f\u0bbf\u0ba4\u0bcd\u0ba4\u0bc1 \u0b95\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bc8 \u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bc7\u0bb1\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1, \u0b95\u0bc1\u0b9f\u0bbf\u0baf\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bc1 \u0baa\u0b95\u0bc1\u0ba4\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0ba4\u0bc0 \u0bb5\u0bbf\u0baa\u0ba4\u0bcd\u0ba4\u0bc1 \u0b85\u0baa\u0bbe\u0baf\u0bae\u0bcd.",
+    "true_department": "Electricity & Power",
+    "predicted_department": "Electricity & Power",
+    "confidence": 0.6169,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-1524",
+    "language": "ta",
+    "text": "\u0baa\u0bc1\u0b95\u0bbe\u0bb0\u0bcd \u0bb5\u0bbf\u0bb5\u0bb0\u0bae\u0bcd: \u0bae\u0bbf\u0ba9\u0bcd\u0bae\u0bbe\u0bb1\u0bcd\u0bb1\u0bbf \u0bb5\u0bc6\u0b9f\u0bbf\u0ba4\u0bcd\u0ba4\u0bc1 \u0b95\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bc8 \u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bc7\u0bb1\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1, \u0b95\u0bc1\u0b9f\u0bbf\u0baf\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bc1 \u0baa\u0b95\u0bc1\u0ba4\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0ba4\u0bc0 \u0bb5\u0bbf\u0baa\u0ba4\u0bcd\u0ba4\u0bc1 \u0b85\u0baa\u0bbe\u0baf\u0bae\u0bcd.",
+    "true_department": "Electricity & Power",
+    "predicted_department": "Electricity & Power",
+    "confidence": 0.6169,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-2322",
+    "language": "mr",
+    "text": "\u0928\u093e\u0917\u0930\u093f\u0915 \u0924\u0915\u094d\u0930\u093e\u0930: \u092e\u094b\u0915\u0933\u094d\u092f\u093e \u092d\u0942\u0916\u0902\u0921\u093e\u0935\u0930 \u092c\u093e\u0902\u0927\u0915\u093e\u092e \u0921\u0947\u092c\u094d\u0930\u093f\u091c \u092c\u0947\u0915\u093e\u092f\u0926\u0947\u0936\u0940\u0930\u092a\u0923\u0947 \u091f\u093e\u0915\u0932\u0947 \u091c\u093e\u0924 \u0906\u0939\u0947.",
+    "true_department": "Sanitation & Solid Waste",
+    "predicted_department": "Sanitation & Solid Waste",
+    "confidence": 0.5884,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-2337",
+    "language": "mr",
+    "text": "\u092a\u094d\u0930\u092d\u093e\u0917 \u0938\u092e\u0938\u094d\u092f\u093e: \u092e\u094b\u0915\u0933\u094d\u092f\u093e \u092d\u0942\u0916\u0902\u0921\u093e\u0935\u0930 \u092c\u093e\u0902\u0927\u0915\u093e\u092e \u0921\u0947\u092c\u094d\u0930\u093f\u091c \u092c\u0947\u0915\u093e\u092f\u0926\u0947\u0936\u0940\u0930\u092a\u0923\u0947 \u091f\u093e\u0915\u0932\u0947 \u091c\u093e\u0924 \u0906\u0939\u0947.",
+    "true_department": "Sanitation & Solid Waste",
+    "predicted_department": "Sanitation & Solid Waste",
+    "confidence": 0.5819,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-2331",
+    "language": "mr",
+    "text": "\u0905\u0924\u093f \u092e\u0939\u0924\u094d\u0924\u094d\u0935\u093e\u091a\u0947: \u092e\u094b\u0915\u0933\u094d\u092f\u093e \u092d\u0942\u0916\u0902\u0921\u093e\u0935\u0930 \u092c\u093e\u0902\u0927\u0915\u093e\u092e \u0921\u0947\u092c\u094d\u0930\u093f\u091c \u092c\u0947\u0915\u093e\u092f\u0926\u0947\u0936\u0940\u0930\u092a\u0923\u0947 \u091f\u093e\u0915\u0932\u0947 \u091c\u093e\u0924 \u0906\u0939\u0947.",
+    "true_department": "Sanitation & Solid Waste",
+    "predicted_department": "Sanitation & Solid Waste",
+    "confidence": 0.5646,
+    "likely_root_cause": "Borderline low-confidence prediction (near decision boundary)"
+  },
+  {
+    "id": "CMP-2123",
+    "language": "bn",
+    "text": "\u09ac\u09b0\u09cd\u09b7\u09be\u09b0 \u09aa\u09cd\u09b0\u09be\u0995\u09cd\u0995\u09be\u09b2\u09c7 \u09a8\u09b0\u09cd\u09a6\u09ae\u09be\u09af\u09bc \u09ae\u09b6\u09be \u09ae\u09be\u09b0\u09be\u09b0 \u09b8\u09cd\u09aa\u09cd\u09b0\u09c7 \u0995\u09b0\u09be\u09b0 \u0986\u09ac\u09c7\u09a6\u09a8 \u099c\u09be\u09a8\u09be\u099a\u09cd\u099b\u09bf\u0964",
+    "true_department": "Public Health & Vector Control",
+    "predicted_department": "Water Supply & Sewage",
+    "confidence": 0.4616,
+    "likely_root_cause": "Ambiguous lexical overlap across department jurisdictions"
+  }
+]
